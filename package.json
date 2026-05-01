@@ -1,0 +1,12 @@
+{
+  "name": "gradle-builder-ui",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "start": "set ELECTRON_DISABLE_GPU=1 && electron . --disable-gpu --disable-software-rasterizer --in-process-gpu --disable-features=VizDisplayCompositor --disable-gpu-sandbox"
+  },
+  "dependencies": {
+    "electron": "^41.3.0"
+  }
+}

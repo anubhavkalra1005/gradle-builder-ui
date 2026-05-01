@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Gradle Module Builder</title>
+    <link rel="stylesheet" href="./main.css">
+</head>
+
+<body>
+    <div id="aboutModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeAbout()">&times;</span>
+
+            <iframe src="./about.html" style="
+                width:100%;
+                height:300px;
+                border:none;
+            "></iframe>
+        </div>
+    </div>
+    
+    <header class="header">
+        <h2>Gradle Module Builder</h2>
+        <a href="#" class="about-link" onclick="openAbout()">About</a>
+    </header>
+    
+    <div class="container">
+        <div class="modules">
+            <input type="text" id="search" class="search-bar" placeholder="Search modules..."
+                oninput="filterModules()" />
+            <div id="moduleList"></div>
+            <br>
+            <div class="actions">
+                <button onclick="javascript:void(0);">Clean</button>
+                <button onclick="build()">Build</button>
+                <button onclick="javascript:void(0);">Deploy</button>
+            </div>
+        </div>
+        <div class="logs" id="logs"></div>
+    </div>
+
+    <script src="./renderer.js"></script>
+
+</body>
+
+</html>
